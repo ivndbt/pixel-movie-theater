@@ -4,7 +4,7 @@ Check out the project origin story from my [blogpost](https://ivndbt.com/makes/p
 
 ## Naming and formatting
 
-- Name your file like this: `film-title-username.png` or `.gif` (lowercase, words separated by hyphens, no spaces).
+- Name your file like this: `film-fulltitlewithoutspaces-username.png` or `.gif` (lowercase, words separated by hyphens but title all as single string, no spaces).
 - Keep the same indentation as the other poster blocks in `index.html`.
 - Read other rules on the [join the clique section](https://ivndbt.github.io/pixel-movie-theater/#join) before you start.
 
@@ -15,7 +15,7 @@ git clone https://github.com/YOUR-USERNAME/pixel-movie-theater.git
 cd pixel-movie-theater
 git switch -c add-film-title
 # add posters/film-title-username.png
-# add the <figure> block at the top of the .wall div in index.html, above the other posters
+# add the <figure> block at the top of the .wall div in index.html, above the other posters but after the first coming soon one
 git add .
 git commit -m "Add Film Title"
 git push -u origin add-film-title
